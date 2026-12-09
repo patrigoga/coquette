@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Coquette Estilistas | Belleza personalizada</title><link rel="stylesheet" href="/assets/css/style.css"></head>
+<body><header><a class="brand" href="/">Coquette <small>ESTILISTAS</small></a><nav><a href="#tratamientos">Tratamientos</a><a href="#metodo">Nuestro método</a></nav></header>
+<main><section class="hero"><p class="eyebrow">TU BELLEZA, A TU RITMO</p><h1>Una rutina de belleza<br>pensada para ti.</h1><p>Cuidamos tu cabello, tu rostro y tus manos con tratamientos adaptados a tus necesidades.</p><a class="cta" href="#tratamientos">Descubre los tratamientos</a></section>
+<section id="tratamientos"><h2>Tu momento de cuidado</h2><div class="cards"><article><h3>Cabello</h3><p>Hidratación, nutrición y cuidado capilar personalizado.</p></article><article><h3>Rostro</h3><p>Rutinas cosméticas adaptadas a las necesidades de tu piel.</p></article><article><h3>Manos</h3><p>Cuidado, hidratación y belleza de tus manos.</p></article></div></section>
+<section id="metodo"><h2>Un cuidado que evoluciona contigo</h2><p>Conocer tus necesidades, diseñar tu rutina y acompañarte en su evolución. Próximamente podrás descubrir tu plan personalizado.</p></section></main><footer>Coquette Estilistas</footer></body></html>
