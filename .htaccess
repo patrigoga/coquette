@@ -1,0 +1,7 @@
+Options -Indexes
+RewriteEngine On
+RewriteRule ^(?:app|storage|vendor|\.git)(?:/|$) - [F,L,NC]
+RewriteRule ^\.(?!well-known(?:/|$)) - [F,L]
+RewriteRule ^(?:README\.md|composer\.(?:json|lock))$ - [F,L,NC]
+RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+RewriteRule ^$ public/index.php [L]
